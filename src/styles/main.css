@@ -1,0 +1,66 @@
+/* =========================================
+   CREATOR STUDIO SPLIT-SCREEN STYLES
+   ========================================= */
+.studio-layout {
+    display: grid;
+    grid-template-columns: minmax(340px, 520px) minmax(340px, 680px);
+    gap: 20px;
+    width: 100%;
+    max-width: 1240px;
+    margin: 0 auto;
+    align-items: start;
+}
+
+.studio-editor {
+    max-height: 90dvh;
+    overflow-y: auto;
+}
+
+.studio-section {
+    margin-bottom: 18px;
+    padding-bottom: 14px;
+    border-bottom: 1px solid #fbcfe8;
+}
+
+.studio-section h4 {
+    color: #9d174d;
+    margin-bottom: 8px;
+}
+
+.studio-label {
+    display: block;
+    font-size: 0.8em;
+    font-weight: bold;
+    color: #881337;
+    margin: 8px 0 4px;
+}
+
+.studio-input {
+    width: 100%;
+    padding: 9px 12px;
+    border-radius: 12px;
+    border: 1px solid #f472b6;
+    background: rgba(255, 255, 255, 0.9);
+    color: #4a044e;
+    font-family: inherit;
+    font-size: 0.9em;
+    outline: none;
+    margin-bottom: 6px;
+}
+
+.studio-subcard {
+    background: #fff5f7;
+    border: 1px solid #fbcfe8;
+    border-radius: 14px;
+    padding: 10px;
+}
+
+@media screen and (max-width: 960px) {
+    .studio-layout {
+        grid-template-columns: 1fr;
+    }
+
+    .studio-editor {
+        max-height: none;
+    }
+}
